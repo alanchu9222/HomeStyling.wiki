@@ -1,3 +1,3 @@
 Welcome to the HomeStyling wiki!
 
-[https://github.com/alanchu9222/HomeStyling/wiki/Here-is-another-Page]
+[Link to first page](https://github.com/alanchu9222/HomeStyling/wiki/Here-is-another-Page)
